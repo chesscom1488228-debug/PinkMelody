@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff5fa;
+    color: #634653;
+}
+
+
+header {
+    background: #ffffff;
+    padding: 25px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 15px #edcbd8;
+}
+
+header h1 {
+    color: #df86a9;
+    font-size: 28px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #79576a;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e58aaf;
+}
+
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background: linear-gradient(
+        135deg,
+        #ffe0ec,
+        #fff1f7,
+        #f8d6e7
+    );
+}
+
+.hero h2 {
+    font-size: 42px;
+    color: #c76c93;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #e58bad;
+    color: white;
+    padding: 15px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #c96e95;
+    transform: scale(1.05);
+}
+
+.albums {
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.albums h2 {
+    color: #c76c93;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 35px 20px;
+    border-radius: 25px;
+    box-shadow: 0 5px 20px #efd3df;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.emoji {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    color: #d77d9e;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #947b88;
+}
+
+
+footer {
+    background: #f5d6e3;
+    text-align: center;
+    padding: 25px;
+    margin-top: 40px;
+}
+
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h2 {
+        font-size: 29px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
